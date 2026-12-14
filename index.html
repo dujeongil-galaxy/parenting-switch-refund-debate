@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12岁攒1800买Switch被退，孩子的愿望该不该尊重？｜家庭教育话题讨论</title>
+<meta name="description" content="12岁孩子攒下1800元买Switch被家长退回：讨论攒钱毅力与愿望被尊重、游戏是否等于有害、主机游戏与短视频的内容可控性对比，以及堵不如疏的家庭教育思路。含本地立场投票与GitHub Issues反馈入口。">
+<meta name="keywords" content="12岁攒1800买Switch被退,孩子买游戏机被退货,家庭教育,孩子玩游戏,任天堂Switch,主机游戏,游戏第九艺术,短视频沉迷,亲子沟通,堵不如疏">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="dujeongil-galaxy">
+<link rel="canonical" href="https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="switch-refund-parenting-debate">
+<meta property="og:title" content="12岁攒1800买Switch被退，孩子的愿望该不该尊重？">
+<meta property="og:description" content="攒钱的毅力、游戏与短视频的可控性对比、堵不如疏：一场关于家庭教育与主机游戏的话题讨论，附本地立场投票。">
+<meta property="og:url" content="https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="12岁攒1800买Switch被退，孩子的愿望该不该尊重？">
+<meta name="twitter:description" content="攒钱毅力、游戏≠有害、主机与短视频对比、堵不如疏，附本地立场投票。">
+<meta name="theme-color" content="#0f1218">
+<style>
+  :root{
+    --bg:#0f1218;
+    --bg-soft:#161b24;
+    --card:#1a2029;
+    --line:#2a3240;
+    --text:#e8ebf1;
+    --text-2:#9aa5b5;
+    --red:#ff4757;
+    --blue:#2ed3ff;
+    --yellow:#ffcc4d;
+    --green:#3ddc84;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+    line-height:1.7;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px;}
+
+  /* ===== 吸顶导航 ===== */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(15,18,24,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;max-width:960px;margin:0 auto;}
+  .nav-brand{font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px;}
+  .nav-brand .dot{width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block;}
+  .nav-tags{font-size:12px;color:var(--text-2);display:none;}
+  @media(min-width:640px){.nav-tags{display:block;}}
+
+  /* ===== Hero ===== */
+  header.hero{padding:64px 0 40px;border-bottom:1px solid var(--line);}
+  .kicker{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--yellow);border:1px solid rgba(255,204,77,.35);padding:4px 12px;border-radius:999px;margin-bottom:22px;}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.3;font-weight:800;letter-spacing:.5px;}
+  h1 .hl{color:var(--red);}
+  .sub{margin-top:18px;color:var(--text-2);font-size:16px;max-width:640px;}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px;}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;text-align:center;}
+  .stat .num{font-size:clamp(26px,4vw,36px);font-weight:800;}
+  .stat .num.red{color:var(--red);}
+  .stat .num.blue{color:var(--blue);}
+  .stat .num.yellow{color:var(--yellow);}
+  .stat .label{margin-top:6px;font-size:13px;color:var(--text-2);}
+  @media(max-width:520px){.stats{grid-template-columns:1fr;}}
+
+  /* ===== 章节通用 ===== */
+  section{padding:52px 0;border-bottom:1px solid var(--line);}
+  h2{font-size:clamp(20px,3vw,26px);font-weight:700;margin-bottom:26px;display:flex;align-items:center;gap:10px;}
+  h2::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--blue);display:inline-block;}
+
+  /* ===== 时间线 ===== */
+  .timeline{position:relative;padding-left:28px;}
+  .timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line);}
+  .tl-item{position:relative;padding:0 0 26px 18px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{content:"";position:absolute;left:-26px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--blue);}
+  .tl-item.red::before{border-color:var(--red);}
+  .tl-time{font-size:12px;color:var(--text-2);letter-spacing:1px;}
+  .tl-text{margin-top:4px;font-size:15px;}
+
+  /* ===== 观点卡片 ===== */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  @media(max-width:640px){.cards{grid-template-columns:1fr;}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;}
+  .card .icon{font-size:26px;}
+  .card h3{font-size:17px;margin:12px 0 8px;}
+  .card p{font-size:14px;color:var(--text-2);}
+  .card .tag{display:inline-block;margin-top:14px;font-size:12px;color:var(--blue);border:1px solid rgba(46,211,255,.3);padding:2px 10px;border-radius:999px;}
+
+  /* ===== 对比表 ===== */
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:640px){.vs{grid-template-columns:1fr;}}
+  .vs-col{border-radius:16px;padding:24px;border:1px solid var(--line);background:var(--card);}
+  .vs-col.blue{border-color:rgba(46,211,255,.35);}
+  .vs-col.gray{border-color:var(--line);}
+  .vs-col h3{font-size:16px;margin-bottom:14px;}
+  .vs-col ul{list-style:none;}
+  .vs-col li{font-size:14px;color:var(--text-2);padding:7px 0 7px 24px;position:relative;}
+  .vs-col li::before{content:"•";position:absolute;left:6px;}
+  .vs-col.blue li::before{color:var(--blue);}
+  .vs-col.gray li::before{color:var(--text-2);}
+
+  /* ===== 投票 ===== */
+  .poll{background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:30px 24px;text-align:center;}
+  .poll h3{font-size:19px;margin-bottom:6px;}
+  .poll p{color:var(--text-2);font-size:14px;margin-bottom:24px;}
+  .poll-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .poll-btn{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:14px;padding:16px 26px;font-size:15px;font-weight:600;transition:transform .15s,border-color .15s;}
+  .poll-btn:hover{transform:translateY(-2px);}
+  .poll-btn.vote-a{border-color:rgba(255,71,87,.4);}
+  .poll-btn.vote-a.active{background:var(--red);border-color:var(--red);color:#fff;}
+  .poll-btn.vote-b{border-color:rgba(154,165,181,.4);}
+  .poll-btn.vote-b.active{background:#5b6575;border-color:#5b6575;color:#fff;}
+  .bars{margin-top:26px;display:none;text-align:left;}
+  .bar-row{margin:14px 0;}
+  .bar-row .bar-label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;}
+  .bar-track{height:12px;border-radius:999px;background:var(--line);overflow:hidden;}
+  .bar-fill{height:100%;border-radius:999px;width:0;transition:width .6s ease;}
+  .fill-a{background:var(--red);}
+  .fill-b{background:#5b6575;}
+  .poll-note{margin-top:14px;font-size:12px;color:var(--text-2);}
+  .issue-box{display:none;margin-top:22px;padding-top:22px;border-top:1px solid var(--line);}
+  .issue-box.show{display:block;}
+  .issue-box label{display:block;font-size:13px;color:var(--text-2);margin-bottom:8px;text-align:left;}
+  .issue-box textarea{
+    width:100%;min-height:84px;background:var(--bg);border:1px solid var(--line);border-radius:12px;
+    color:var(--text);padding:12px 14px;font-size:14px;font-family:inherit;resize:vertical;
+  }
+  .issue-box textarea:focus{outline:none;border-color:var(--blue);}
+  .issue-btn{
+    margin-top:14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+    background:#24292f;border:1px solid var(--line);color:#fff;border-radius:12px;padding:12px 22px;font-size:14px;font-weight:600;
+  }
+  .issue-btn:hover{background:#32383f;}
+  .issue-hint{margin-top:10px;font-size:12px;color:var(--text-2);text-align:left;}
+
+  /* ===== 评论墙 ===== */
+  .comments{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  @media(max-width:640px){.comments{grid-template-columns:1fr;}}
+  .cmt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;}
+  .cmt .who{font-size:13px;font-weight:600;color:var(--blue);margin-bottom:8px;}
+  .cmt .say{font-size:14px;color:var(--text-2);}
+
+  /* ===== 友链 ===== */
+  .friend-links{padding:40px 0 8px;}
+  .friend-links h2{font-size:18px;}
+  .fln-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px;}
+  @media(max-width:640px){.fln-grid{grid-template-columns:1fr;}}
+  .fln-grid a{
+    display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;color:var(--text);text-decoration:none;font-size:14px;transition:border-color .15s,transform .15s;
+  }
+  .fln-grid a:hover{border-color:var(--blue);transform:translateY(-2px);}
+  .fln-grid a small{display:block;color:var(--text-2);font-size:12px;margin-top:3px;}
+
+  footer{padding:36px 0 48px;color:var(--text-2);font-size:13px;text-align:center;}
+  .tags{margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+  .tags span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:12px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand"><span class="dot"></span><span>话题观察 · 1800元的退单</span></div>
+    <div class="nav-tags">#游戏破壁计划 #家庭教育 #任天堂Switch</div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">● 热点话题整理</span>
+    <h1>12岁攒下<span class="hl">1800块</span>买了台主机，<br>然后被妈妈逼着退掉了。</h1>
+    <p class="sub">一段引发争论的视频：孩子靠自己一点点攒钱买到真正想要的东西，订单最终还是退了。真正被退回的，也许不只是一台游戏机。</p>
+    <div class="stats">
+      <div class="stat"><div class="num blue" data-count="12">0</div><div class="label">孩子年龄（岁）</div></div>
+      <div class="stat"><div class="num yellow" data-count="1800" data-prefix="¥">0</div><div class="label">靠零钱攒下的金额</div></div>
+      <div class="stat"><div class="num red" data-count="1">0</div><div class="label">被退回的主机</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>事情经过</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-time">背景</div>
+        <div class="tl-text">一个十二周岁的孩子，把平时一点点省下的零钱攒在一起，凑出 1800 元。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">下单</div>
+        <div class="tl-text">他用这笔钱买了一台自己心仪已久的游戏机，没有拿去手游里氪金抽卡。</div>
+      </div>
+      <div class="tl-item red">
+        <div class="tl-time">结局</div>
+        <div class="tl-text">家长以未成年人高消费为由，找到商家把订单退掉。法理上站得住，但孩子那股攒钱的劲，也一并被退了回去。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>争论的四个焦点</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🪙</div>
+        <h3>被扼杀的不只是主机</h3>
+        <p>12 岁要攒下 1800 元，意味着一次次拒绝同学的零食和小物件，扛住即时诱惑。这份延迟满足和毅力，比机器本身贵得多。</p>
+        <span class="tag">毅力 · 自我管理</span>
+      </div>
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>游戏不等于洪水猛兽</h3>
+        <p>游戏被称为第九艺术：独立游戏考验手脑协作，模拟经营要用到各类知识。主机平台的作品多数阳光正向，内容家长可以掌控。</p>
+        <span class="tag">第九艺术 · 手脑协作</span>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>双标：短视频就放心？</h3>
+        <p>允许孩子抱着手机一条条刷算法推荐的短视频，却不允许他玩一台内容可控的主机。短视频里不适合孩子的内容，大人反而刷不到。</p>
+        <span class="tag">信息茧房 · 内容可控性</span>
+      </div>
+      <div class="card">
+        <div class="icon">🚧</div>
+        <h3>堵不如疏，路会绕着走</h3>
+        <p>事情都有两面性。硬把一条阳光的路堵死，孩子往往会找另一条更不可控的路来代偿。热爱也可能变成职业：策划、电竞、解说、周边贸易都是正经行当。</p>
+        <span class="tag">疏导 · 职业可能</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>同样是屏幕时间，差别在哪</h2>
+    <div class="vs">
+      <div class="vs-col blue">
+        <h3>🎮 主机游戏</h3>
+        <ul>
+          <li>作品分级清晰，内容家长可挑选、可掌控</li>
+          <li>通关需要反复尝试，锻炼抗压与拆解问题的能力</li>
+          <li>双人游戏可以亲子一起体验、一起通关</li>
+          <li>一次性买断，不存在抽卡、氪金套路</li>
+        </ul>
+      </div>
+      <div class="vs-col gray">
+        <h3>📱 短视频信息流</h3>
+        <ul>
+          <li>算法持续投喂，大人看不到孩子日常刷到的内容</li>
+          <li>被动滑动，几乎不需要主动决策与坚持</li>
+          <li>时长容易失控，却常被默认成“安静听话”</li>
+          <li>广告、直播、打赏链路环环相扣</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="poll" id="poll">
+      <h3>这件事，你站哪一边？</h3>
+      <p>选择先存在本机浏览器；也可一键带到 GitHub Issues 留言</p>
+      <div class="poll-btns">
+        <button class="poll-btn vote-a" data-vote="a">站孩子：攒钱的愿望该被尊重</button>
+        <button class="poll-btn vote-b" data-vote="b">站家长：退货有现实考量</button>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar-row">
+          <div class="bar-label"><span>站孩子</span><span id="pctA">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-a" id="fillA"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>站家长</span><span id="pctB">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-b" id="fillB"></div></div>
+        </div>
+      </div>
+      <div class="issue-box" id="issueBox">
+        <label for="issueMsg">补充留言（可选，会带进 Issue 正文）</label>
+        <textarea id="issueMsg" placeholder="说说你为什么站这一边…"></textarea>
+        <button class="issue-btn" id="issueBtn">🐙 在 GitHub Issues 中提交这条意见</button>
+        <div class="issue-hint">跳转到 GitHub 新建 Issue 页，标题与正文已预填；需你本人登录后点提交，页面不持有也不存储任何凭证。</div>
+      </div>
+      <div class="poll-note" id="note">点击按钮投票 · 示例基准票：孩子 78% / 家长 22%</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>评论区里的几种声音</h2>
+    <div class="comments">
+      <div class="cmt">
+        <div class="who">@路人甲</div>
+        <div class="say">“能忍住不吃不喝攒 1800，这自制力放到哪件事上都不会差，可惜劲被浇灭了。”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@理性家长</div>
+        <div class="say">“退货不是目的，担心的是沉迷。但更好的做法是立规矩、定时长，而不是直接退掉。”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@老玩家</div>
+        <div class="say">“我小时候家长也不让碰游戏，后来自己看攻略、学翻译、做二创，这条路反而走成了职业。”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@旁观者</div>
+        <div class="say">“法理上可以退，情理上孩子会记很久。比起一台机器，他记住的是‘我的愿望不值得被认真对待’。”</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="friend-links" id="friend-links">
+  <div class="wrap">
+    <h2>相关项目</h2>
+    <div class="fln-grid">
+      <a href="https://dujeongil-galaxy.github.io/shuangxiugou/">双休购 · ShuangxiuGo<small>打工人反向考核企业双休的品牌避雷与白名单</small></a>
+      <a href="https://dujeongil-galaxy.github.io/internet-addiction-camps/">戒网瘾学校之后<small>关于戒除网瘾学校与青少年教育的观察记录</small></a>
+      <a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/">隧道火灾逃生指南<small>浓烟自救与三秒决策的安全科普单页</small></a>
+      <a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/">隧道火灾逃生模拟<small>隧道起火情境交互模拟</small></a>
+      <a href="https://dujeongil-galaxy.github.io/why-i-like-korea/">哈韩的一个理由<small>对韩国文化与社会现象的个人观察</small></a>
+      <a href="https://dujeongil-galaxy.github.io/dating-data-factcheck/">婚恋数据溯源核查<small>对婚恋领域流传数据与说法的逐条核查</small></a>
+      <a href="https://dujeongil-galaxy.github.io/12321-complaint-guide/">12321 投诉骚扰电话指南<small>骚扰电话与垃圾信息的投诉流程清单</small></a>
+      <a href="https://github.com/dujeongil-galaxy">站长其他项目<small>GitHub 账号下的全部开源仓库</small></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>本页内容根据公开视频话题整理，仅作观点讨论，不代表对任何一方的定性评判。源码与反馈：<a href="https://github.com/dujeongil-galaxy/switch-refund-parenting-debate" style="color:var(--blue)">GitHub 仓库</a></div>
+    <div class="tags">
+      <span>#游戏破壁计划</span><span>#抖音精选</span><span>#任天堂Switch</span><span>#孩子玩游戏</span><span>#家庭教育</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== 数字滚动 =====
+  function animateCount(el){
+    const target = parseInt(el.dataset.count,10);
+    const prefix = el.dataset.prefix || '';
+    const dur = 900, start = performance.now();
+    function tick(now){
+      const p = Math.min((now-start)/dur,1);
+      const val = Math.round(target * (1-Math.pow(1-p,3)));
+      el.textContent = prefix + val;
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ animateCount(e.target); io.unobserve(e.target); }
+    });
+  },{threshold:.4});
+  document.querySelectorAll('.num[data-count]').forEach(el=>io.observe(el));
+
+  // ===== 本地投票 =====
+  const BASE_A = 78, BASE_B = 22; // 示例基准比例
+  const KEY = 'switch1800_vote';
+  // GitHub Issues 目标仓库
+  const GH_OWNER = 'dujeongil-galaxy';
+  const GH_REPO = 'switch-refund-parenting-debate';
+  const SIDE_TEXT = { a: '站孩子', b: '站家长' };
+  const buttons = document.querySelectorAll('.poll-btn');
+  const bars = document.getElementById('bars');
+  const note = document.getElementById('note');
+  const issueBox = document.getElementById('issueBox');
+  const issueBtn = document.getElementById('issueBtn');
+  const issueMsg = document.getElementById('issueMsg');
+  let currentVote = null;
+
+  function render(vote){
+    currentVote = vote;
+    let a = BASE_A, b = BASE_B;
+    if(vote === 'a'){ a += 1; }
+    if(vote === 'b'){ b += 1; }
+    const total = a + b;
+    const pa = Math.round(a/total*100);
+    const pb = 100 - pa;
+    bars.style.display = 'block';
+    document.getElementById('fillA').style.width = pa + '%';
+    document.getElementById('fillB').style.width = pb + '%';
+    document.getElementById('pctA').textContent = pa + '%';
+    document.getElementById('pctB').textContent = pb + '%';
+    buttons.forEach(btn=>btn.classList.toggle('active', btn.dataset.vote === vote));
+    if(vote){
+      note.textContent = '已记录你的选择 · 数据仅保存在本机浏览器';
+      issueBox.classList.add('show');
+    }
+  }
+  buttons.forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const v = btn.dataset.vote;
+      localStorage.setItem(KEY, v);
+      render(v);
+    });
+  });
+
+  // ===== 跳转 GitHub Issues（预填标题正文，不在前端持有凭证） =====
+  issueBtn.addEventListener('click', ()=>{
+    if(!GH_REPO){
+      alert('还没配置目标仓库：请在 index.html 顶部脚本里填上 GH_REPO。');
+      return;
+    }
+    if(!currentVote){ alert('请先选择立场'); return; }
+    const side = SIDE_TEXT[currentVote];
+    const msg = issueMsg.value.trim();
+    const now = new Date().toLocaleString('zh-CN');
+    const title = `[话题反馈] 12岁攒1800买Switch被退 · ${side}`;
+    const body = [
+      `## 立场：${side}`,
+      `- 来源话题：12 岁攒 1800 元买 Switch 被家长退回`,
+      `- 提交时间：${now}`,
+      '',
+      '## 留言',
+      msg || '（未填写补充留言）',
+      '',
+      '---',
+      '*本 Issue 由本地话题页预填生成，提交人以本人 GitHub 账号为准。*'
+    ].join('\n');
+    const url = `https://github.com/${GH_OWNER}/${GH_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+    window.open(url, '_blank');
+  });
+
+  const saved = localStorage.getItem(KEY);
+  if(saved){ render(saved); }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "12岁攒1800买Switch被退，孩子的愿望该不该尊重？",
+      "description": "讨论12岁孩子攒1800元买主机被退回一事：攒钱毅力与愿望被尊重、游戏是否等于有害、主机游戏与短视频的内容可控性对比，以及堵不如疏的家庭教育思路。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": { "@type": "Person", "name": "dujeongil-galaxy" },
+      "publisher": { "@type": "Person", "name": "dujeongil-galaxy" },
+      "mainEntityOfPage": "https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/",
+      "keywords": "孩子买游戏机被退货,家庭教育,主机游戏,短视频沉迷,亲子沟通,堵不如疏"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "孩子攒钱买游戏机被家长退货，法理上站得住吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "未成年人进行与其年龄不符的大额消费，家长依法可以主张退货，商家在法理上处于被动；但法理成立不等于对孩子没有伤害，攒钱过程中体现的延迟满足与毅力，以及孩子对愿望的珍视，同样需要被考虑。" }
+        },
+        {
+          "@type": "Question",
+          "name": "玩游戏一定就会影响学习吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不是绝对的。游戏被称为第九艺术，部分作品锻炼手脑协作、规划决策与抗压能力；模拟经营类还会用到各类知识。关键在于内容选择、时长约定与亲子共同参与，而不是一概否定。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么家长允许刷短视频，却不允许玩主机游戏？",
+          "acceptedAnswer": { "@type": "Answer", "text": "这是常见的双标：主机游戏内容家长可以挑选和掌控，而短视频由算法持续投喂，孩子日常刷到的内容大人往往看不到。相比被动滑动的信息流，主机作品的分级与可控性反而更清楚。" }
+        },
+        {
+          "@type": "Question",
+          "name": "担心孩子沉迷游戏，应该硬堵还是疏导？",
+          "acceptedAnswer": { "@type": "Answer", "text": "硬堵一条阳光的路，孩子往往会寻找更不可控的方式代偿。更可行的做法是约定时长、挑选合适作品、亲子一起体验，并把兴趣引导到策划、电竞、解说、周边等相关方向，堵不如疏。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

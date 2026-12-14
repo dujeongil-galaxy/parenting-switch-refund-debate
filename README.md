@@ -1,0 +1,75 @@
+> 语言：**中文** · [English](README.en.md)
+
+# 12岁攒1800买Switch被退，孩子的愿望该不该尊重？
+
+一份围绕「未成年人攒钱买主机被家长退货」的话题讨论单页：攒钱过程体现的毅力与愿望该如何看待、游戏是否等于有害、主机游戏与短视频在内容可控性上的差别，以及「堵不如疏」的家庭教育思路。纯静态单文件，关闭 JavaScript 投票仍可阅读正文。
+
+**在线访问：** https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/
+
+## 这份页面想讨论什么
+
+事件本身很简单：一个十二岁的孩子把平时省下的零钱凑到 1800 元，买了一台心仪已久的游戏机，最终被家长以未成年人大额消费为由退回。法理上家长可以主张退货，但页面同时整理了争论中另外几个角度：攒钱背后的延迟满足与毅力、主机作品的内容可控性、短视频信息流的不可控，以及硬性封堵之后可能出现的代偿路径。
+
+## 页面包含
+
+| 章节 | 内容 |
+| --- | --- |
+| 事情经过 | 攒钱、下单、退货三阶段时间线 |
+| 争论焦点 | 毅力被扼杀、游戏不等于洪水猛兽、对短视频的双标、堵不如疏 |
+| 屏幕时间对比 | 主机游戏与短视频信息流在内容可控性、主动性、付费方式上的对照 |
+| 立场投票 | 本地浏览器记录「站孩子 / 站家长」，可一键预填到本仓库 GitHub Issues |
+| 评论墙 | 四种代表性旁观观点，不代表页面立场 |
+| 相关项目 | 同账号下其他开源站点互链 |
+
+## 关键词与命名
+
+仓库名 `switch-refund-parenting-debate` 由英文高频词组合而成（switch / refund / parenting / debate），页面标题把中文搜索问句前置：**「12岁攒1800买Switch被退」「孩子买游戏机被退货」「玩游戏影响学习吗」「孩子沉迷游戏怎么办」**，正文覆盖「家庭教育」「主机游戏」「短视频沉迷」「亲子沟通」「堵不如疏」等表达。不追冷门词，只用真实有人在搜的说法。
+
+配套 `robots.txt`、`sitemap.xml`、`canonical`、`og:*`、`Twitter Card` 与 `Article` + `FAQPage` 结构化数据，只按 Google / Bing 的规则做，不针对百度做任何特殊处理。
+
+## 文件结构
+
+```
+index.html     单文件自包含页面（内联 CSS、内联 JS、JSON-LD）
+favicon.svg    站点图标
+robots.txt     允许收录并指向 sitemap
+sitemap.xml    单页站点地图
+.nojekyll      关闭 GitHub Pages 的 Jekyll 处理
+README.md      中文说明（默认）
+README.en.md   English README
+```
+
+## 本地预览
+
+纯静态站点，没有构建步骤：克隆后直接打开根目录 `index.html`，或起一个本地静态服务。
+
+```bash
+# 任选其一
+python -m http.server 8137 --bind 127.0.0.1
+npx serve .
+```
+
+## 内容来源与免责
+
+页面内容根据一段公开短视频话题整理，仅作观点讨论与家庭教育角度的交流，不构成对家长、商家或任何一方的定性评判；文中评论墙为代表性观点陈列，不代表本站立场。涉及未成年人消费与家庭教育的具体问题，请结合实际情况沟通判断。
+
+## 授权
+
+内容可自由转载，转载请注明来源链接。
+
+<!-- FLN:START -->
+## 友链
+
+同一账号下的其他项目，内容各自独立，按兴趣自取：
+
+- [双休购 · ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/)
+- [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
+- [隧道火灾逃生指南](https://dujeongil-galaxy.github.io/tunnel-fire-escape/)
+- [隧道火灾逃生模拟](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
+- [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
+- [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
+- [12321 投诉骚扰电话指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/)
+- [站点首页](https://dujeongil-galaxy.github.io/)
+- [站长其他项目](https://github.com/dujeongil-galaxy)
+
+<!-- FLN:END -->
