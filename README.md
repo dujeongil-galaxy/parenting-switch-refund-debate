@@ -4,7 +4,7 @@
 
 一份围绕「未成年人攒钱买主机被家长退货」的话题讨论单页：攒钱过程体现的毅力与愿望该如何看待、游戏是否等于有害、主机游戏与短视频在内容可控性上的差别，以及「堵不如疏」的家庭教育思路。纯静态单文件，关闭 JavaScript 投票仍可阅读正文。
 
-**在线访问：** https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/
+**在线访问：** https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/
 
 ## 这份页面想讨论什么
 
@@ -23,7 +23,7 @@
 
 ## 关键词与命名
 
-仓库名 `switch-refund-parenting-debate` 由英文高频词组合而成（switch / refund / parenting / debate），页面标题把中文搜索问句前置：**「12岁攒1800买Switch被退」「孩子买游戏机被退货」「玩游戏影响学习吗」「孩子沉迷游戏怎么办」**，正文覆盖「家庭教育」「主机游戏」「短视频沉迷」「亲子沟通」「堵不如疏」等表达。不追冷门词，只用真实有人在搜的说法。
+仓库名 `parenting-switch-refund-debate` 按「主题 + 事件」排序，由英文高频词组合而成（parenting / switch / refund / debate）：家庭教育打头，Switch 退货是引出话题的案例。页面标题把中文搜索问句前置：**「12岁攒1800买Switch被退」「孩子买游戏机被退货」「玩游戏影响学习吗」「孩子沉迷游戏怎么办」**，正文覆盖「家庭教育」「主机游戏」「短视频沉迷」「亲子沟通」「堵不如疏」等表达。不追冷门词，只用真实有人在搜的说法。
 
 配套 `robots.txt`、`sitemap.xml`、`canonical`、`og:*`、`Twitter Card` 与 `Article` + `FAQPage` 结构化数据，只按 Google / Bing 的规则做，不针对百度做任何特殊处理。
 

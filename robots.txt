@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/sitemap.xml
+Sitemap: https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/sitemap.xml

@@ -4,7 +4,7 @@
 
 A single-page discussion around the story of a minor who saved up for a game console and had the purchase refunded by a parent: the discipline and wish behind saving money, whether games are inherently harmful, how console games compare with short-video feeds in terms of content control, and the parenting idea of guiding rather than blocking. Plain static single file; the readable content stays available even without JavaScript.
 
-**Live site:** https://dujeongil-galaxy.github.io/switch-refund-parenting-debate/
+**Live site:** https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/
 
 ## What this page discusses
 
@@ -23,7 +23,7 @@ The core event: a twelve-year-old saved loose change until he had ¥1,800 and bo
 
 ## Keywords and naming
 
-The repository name `switch-refund-parenting-debate` combines common English search terms (switch / refund / parenting / debate). The page title leads with the Chinese question people actually search for. The page carries `robots.txt`, `sitemap.xml`, `canonical`, `og:*`, Twitter Card, and `Article` + `FAQPage` structured data, following Google / Bing guidelines only; no Baidu-specific optimization.
+The repository name `parenting-switch-refund-debate` orders theme before event, combining common English search terms (parenting / switch / refund / debate): parenting leads, the Switch refund is the case that opens the topic. The page title leads with the Chinese question people actually search for. The page carries `robots.txt`, `sitemap.xml`, `canonical`, `og:*`, Twitter Card, and `Article` + `FAQPage` structured data, following Google / Bing guidelines only; no Baidu-specific optimization.
 
 ## Structure
 
