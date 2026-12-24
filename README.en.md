@@ -2,6 +2,8 @@
 
 # A 12-Year-Old Saved ¥1,800 for a Switch — Then the Order Was Refunded. Whose Wish Should Be Respected?
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 A single-page discussion around the story of a minor who saved up for a game console and had the purchase refunded by a parent: the discipline and wish behind saving money, whether games are inherently harmful, how console games compare with short-video feeds in terms of content control, and the parenting idea of guiding rather than blocking. Plain static single file; the readable content stays available even without JavaScript.
 
 **Live site:** https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/

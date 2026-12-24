@@ -2,6 +2,8 @@
 
 # 12岁攒1800买Switch被退，孩子的愿望该不该尊重？
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 一份围绕「未成年人攒钱买主机被家长退货」的话题讨论单页：攒钱过程体现的毅力与愿望该如何看待、游戏是否等于有害、主机游戏与短视频在内容可控性上的差别，以及「堵不如疏」的家庭教育思路。纯静态单文件，关闭 JavaScript 投票仍可阅读正文。
 
 **在线访问：** https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/
